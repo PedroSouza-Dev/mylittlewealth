@@ -1,6 +1,6 @@
 from django.apps import AppConfig
 
 
-class InvestimentsConfig(AppConfig):
+class InvestmentsConfig(AppConfig):
     default_auto_field = 'django.db.models.BigAutoField'
-    name = 'investiments'
+    name = 'investments'
