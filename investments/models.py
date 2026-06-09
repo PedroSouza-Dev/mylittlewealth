@@ -10,7 +10,7 @@ class Asset(models.Model):
     ticker = models.CharField(max_length=10, unique=True)
     name = models.CharField(max_length=100)
     asset_type = models.CharField(max_length=10, choices=ASSET_TYPES, default='STOCK')
-    created_at = modelsDateTimeField(auto_now_add=True)
+    created_at = models.DateTimeField(auto_now_add=True)
 
     def __str__(self):
         return f"{self.ticker} - {self.name}"
